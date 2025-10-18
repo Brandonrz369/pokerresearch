@@ -1,0 +1,9 @@
+/build/
+cpp/build/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.vcxproj*
+.DS_Store
