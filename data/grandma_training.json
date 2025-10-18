@@ -1,0 +1,195 @@
+[
+  {
+    "title": "Flop: Top pair, top kicker",
+    "tip": "Lean into the pressure when you've got the best of it.",
+    "hand": {
+      "hand_id": "grandma-001",
+      "hero_id": "grandma",
+      "round": "flop",
+      "pot": 42.0,
+      "to_call": 10.0,
+      "board": [
+        "Ah",
+        "Td",
+        "7s"
+      ],
+      "players": [
+        {
+          "player_id": "grandma",
+          "stack": 130.0,
+          "position": "BTN",
+          "cards": [
+            "As",
+            "Kh"
+          ],
+          "is_active": true,
+          "contribution": 12.0
+        },
+        {
+          "player_id": "pro",
+          "stack": 95.0,
+          "position": "SB",
+          "cards": [],
+          "is_active": true,
+          "contribution": 10.0
+        },
+        {
+          "player_id": "pro2",
+          "stack": 88.0,
+          "position": "BB",
+          "cards": [],
+          "is_active": false,
+          "contribution": 10.0
+        }
+      ],
+      "actions": [
+        {
+          "player_id": "grandma",
+          "move": "raise",
+          "amount": 12.0,
+          "round": "preflop"
+        },
+        {
+          "player_id": "pro",
+          "move": "call",
+          "amount": 12.0,
+          "round": "preflop"
+        },
+        {
+          "player_id": "pro2",
+          "move": "fold",
+          "amount": 10.0,
+          "round": "preflop"
+        },
+        {
+          "player_id": "pro",
+          "move": "bet",
+          "amount": 10.0,
+          "round": "flop"
+        }
+      ],
+      "next_to_act": "grandma"
+    }
+  },
+  {
+    "title": "Preflop: Pocket queens in the small blind",
+    "tip": "A hearty raise keeps the wolves honest.",
+    "hand": {
+      "hand_id": "grandma-002",
+      "hero_id": "grandma",
+      "round": "preflop",
+      "pot": 6.0,
+      "to_call": 3.0,
+      "board": [],
+      "players": [
+        {
+          "player_id": "grandma",
+          "stack": 150.0,
+          "position": "SB",
+          "cards": [
+            "Qd",
+            "Qc"
+          ],
+          "is_active": true,
+          "contribution": 1.0
+        },
+        {
+          "player_id": "button",
+          "stack": 110.0,
+          "position": "BTN",
+          "cards": [],
+          "is_active": true,
+          "contribution": 3.0
+        },
+        {
+          "player_id": "big_blind",
+          "stack": 140.0,
+          "position": "BB",
+          "cards": [],
+          "is_active": true,
+          "contribution": 3.0
+        }
+      ],
+      "actions": [
+        {
+          "player_id": "button",
+          "move": "raise",
+          "amount": 3.0,
+          "round": "preflop"
+        },
+        {
+          "player_id": "grandma",
+          "move": "call",
+          "amount": 2.0,
+          "round": "preflop"
+        },
+        {
+          "player_id": "big_blind",
+          "move": "call",
+          "amount": 2.0,
+          "round": "preflop"
+        }
+      ],
+      "next_to_act": "grandma"
+    }
+  },
+  {
+    "title": "Turn: Nut flush draw with overcards",
+    "tip": "Pressure them while you have all the sweet outs.",
+    "hand": {
+      "hand_id": "grandma-003",
+      "hero_id": "grandma",
+      "round": "turn",
+      "pot": 58.0,
+      "to_call": 15.0,
+      "board": [
+        "Js",
+        "9s",
+        "3d",
+        "2s"
+      ],
+      "players": [
+        {
+          "player_id": "grandma",
+          "stack": 95.0,
+          "position": "CO",
+          "cards": [
+            "As",
+            "Qs"
+          ],
+          "is_active": true,
+          "contribution": 20.0
+        },
+        {
+          "player_id": "villain",
+          "stack": 75.0,
+          "position": "BTN",
+          "cards": [],
+          "is_active": true,
+          "contribution": 25.0
+        }
+      ],
+      "actions": [
+        {
+          "player_id": "grandma",
+          "move": "raise",
+          "amount": 10.0,
+          "round": "flop"
+        },
+        {
+          "player_id": "villain",
+          "move": "call",
+          "amount": 10.0,
+          "round": "flop"
+        },
+        {
+          "player_id": "villain",
+          "move": "bet",
+          "amount": 15.0,
+          "round": "turn"
+        }
+      ],
+      "next_to_act": "grandma"
+    }
+  }
+]
